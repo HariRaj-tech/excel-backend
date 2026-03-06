@@ -1,0 +1,6 @@
+id,name,age,grade,active
+1,Alice,22,A,TRUE
+2,Bob,25,B,FALSE
+3,Charlie,21,A,TRUE
+4,Diana,23,C,TRUE
+5,Eve,24,B,FALSE
